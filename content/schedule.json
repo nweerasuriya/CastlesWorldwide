@@ -551,7 +551,14 @@
         "caption": "🏰 Chateau De Saint Auvent #castles #castlesworldwide #CastleLovers #shorts ✨"
       },
       "scheduled_date": "2026-11-29",
-      "posted": false
+      "posted": true,
+      "youtube_video_id": "H-FA1x7mA1U",
+      "instagram_media_id": "18504988192103015",
+      "posted_timestamp": "2026-11-29T16:04:48.669475",
+      "platforms_posted": {
+        "youtube": true,
+        "instagram": true
+      }
     },
     {
       "id": "castle_021",
