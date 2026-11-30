@@ -579,7 +579,14 @@
         "caption": "🏰 Chateau De Vallauris #castles #castlesworldwide #CastleLovers #shorts ✨"
       },
       "scheduled_date": "2026-11-30",
-      "posted": false
+      "posted": true,
+      "youtube_video_id": "sKRZNTA24PU",
+      "instagram_media_id": "18104230205532808",
+      "posted_timestamp": "2026-11-30T16:04:41.503410",
+      "platforms_posted": {
+        "youtube": true,
+        "instagram": true
+      }
     },
     {
       "id": "castle_022",
