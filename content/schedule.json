@@ -607,7 +607,14 @@
         "caption": "🏰 Upton Castle Gardens #castles #castlesworldwide #CastleLovers #shorts ✨"
       },
       "scheduled_date": "2026-12-01",
-      "posted": false
+      "posted": true,
+      "youtube_video_id": "N9k5EwsUtTY",
+      "instagram_media_id": "18134933560826695",
+      "posted_timestamp": "2026-12-01T16:06:00.199186",
+      "platforms_posted": {
+        "youtube": true,
+        "instagram": true
+      }
     },
     {
       "id": "castle_023",
