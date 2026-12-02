@@ -635,7 +635,14 @@
         "caption": "🏰 Maison Forte De Reignac #castles #castlesworldwide #CastleLovers #shorts ✨"
       },
       "scheduled_date": "2026-12-02",
-      "posted": false
+      "posted": true,
+      "youtube_video_id": "8f4IGsm96Co",
+      "instagram_media_id": "18114557579181922",
+      "posted_timestamp": "2026-12-02T16:06:56.395361",
+      "platforms_posted": {
+        "youtube": true,
+        "instagram": true
+      }
     },
     {
       "id": "castle_024",
