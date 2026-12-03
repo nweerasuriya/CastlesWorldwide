@@ -663,7 +663,14 @@
         "caption": "🏰 Chateau De L Ebaupinay #castles #castlesworldwide #CastleLovers #shorts ✨"
       },
       "scheduled_date": "2026-12-03",
-      "posted": false
+      "posted": true,
+      "youtube_video_id": "Hu2eU3EbZ10",
+      "instagram_media_id": "18123648692048823",
+      "posted_timestamp": "2026-12-03T16:06:04.430845",
+      "platforms_posted": {
+        "youtube": true,
+        "instagram": true
+      }
     },
     {
       "id": "castle_025",
