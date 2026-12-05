@@ -719,7 +719,14 @@
         "caption": "🏰 Chateau De Canaples #castles #castlesworldwide #CastleLovers #shorts ✨"
       },
       "scheduled_date": "2026-12-05",
-      "posted": false
+      "posted": true,
+      "youtube_video_id": "sg90zcfMXOA",
+      "instagram_media_id": "18172517068488413",
+      "posted_timestamp": "2026-12-05T16:04:17.668494",
+      "platforms_posted": {
+        "youtube": true,
+        "instagram": true
+      }
     },
     {
       "id": "castle_027",
