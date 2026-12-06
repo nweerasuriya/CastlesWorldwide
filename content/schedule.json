@@ -747,7 +747,14 @@
         "caption": "🏰 Chateau Du Grand Coudray #castles #castlesworldwide #CastleLovers #shorts ✨"
       },
       "scheduled_date": "2026-12-06",
-      "posted": false
+      "posted": true,
+      "youtube_video_id": "gQVhYDXZv3c",
+      "instagram_media_id": "18135836152765664",
+      "posted_timestamp": "2026-12-06T16:03:53.055850",
+      "platforms_posted": {
+        "youtube": true,
+        "instagram": true
+      }
     }
   ]
 }
