@@ -47,7 +47,14 @@
         "caption": "🏰 Chateau Du Fresne #castles #castlesworldwide #CastleLovers #shorts ✨"
       },
       "scheduled_date": "2026-12-11",
-      "posted": false
+      "posted": true,
+      "youtube_video_id": "AYP_Zk4EDZA",
+      "instagram_media_id": "18109981819986069",
+      "posted_timestamp": "2026-12-11T16:05:12.481851",
+      "platforms_posted": {
+        "youtube": true,
+        "instagram": true
+      }
     },
     {
       "id": "castle_003",
