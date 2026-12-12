@@ -75,7 +75,14 @@
         "caption": "🏰 Chateau De Lissieu #castles #castlesworldwide #CastleLovers #shorts ✨"
       },
       "scheduled_date": "2026-12-12",
-      "posted": false
+      "posted": true,
+      "youtube_video_id": "_qTN09qQN_U",
+      "instagram_media_id": "17994216735093439",
+      "posted_timestamp": "2026-12-12T16:04:30.843507",
+      "platforms_posted": {
+        "youtube": true,
+        "instagram": true
+      }
     },
     {
       "id": "castle_004",
