@@ -159,7 +159,14 @@
         "caption": "🏰 Chateau De Corcelles En Beaujolais #castles #castlesworldwide #CastleLovers #shorts ✨"
       },
       "scheduled_date": "2026-12-15",
-      "posted": false
+      "posted": true,
+      "youtube_video_id": "mquQLN6rzoo",
+      "instagram_media_id": "18040026992667067",
+      "posted_timestamp": "2026-12-15T16:05:31.063005",
+      "platforms_posted": {
+        "youtube": true,
+        "instagram": true
+      }
     },
     {
       "id": "castle_007",
