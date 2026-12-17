@@ -215,7 +215,14 @@
         "caption": "🏰 Galgorm Castle #castles #castlesworldwide #CastleLovers #shorts ✨"
       },
       "scheduled_date": "2026-12-17",
-      "posted": false
+      "posted": true,
+      "youtube_video_id": "g9UfvjxEU5o",
+      "instagram_media_id": "17956244445053945",
+      "posted_timestamp": "2026-12-17T16:04:01.307190",
+      "platforms_posted": {
+        "youtube": true,
+        "instagram": true
+      }
     },
     {
       "id": "castle_009",
