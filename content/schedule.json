@@ -243,7 +243,14 @@
         "caption": "🏰 Chateau De Belet #castles #castlesworldwide #CastleLovers #shorts ✨"
       },
       "scheduled_date": "2026-12-18",
-      "posted": false
+      "posted": true,
+      "youtube_video_id": "0MGSmN8HXrA",
+      "instagram_media_id": "17969520162214128",
+      "posted_timestamp": "2026-12-18T16:03:56.105853",
+      "platforms_posted": {
+        "youtube": true,
+        "instagram": true
+      }
     },
     {
       "id": "castle_010",
