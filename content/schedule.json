@@ -271,7 +271,14 @@
         "caption": "🏰 Whytbank Tower #castles #castlesworldwide #CastleLovers #shorts ✨"
       },
       "scheduled_date": "2026-12-19",
-      "posted": false
+      "posted": true,
+      "youtube_video_id": "lI2-i4cHN2Q",
+      "instagram_media_id": "18090810308711004",
+      "posted_timestamp": "2026-12-19T16:04:07.914455",
+      "platforms_posted": {
+        "youtube": true,
+        "instagram": true
+      }
     },
     {
       "id": "castle_011",
