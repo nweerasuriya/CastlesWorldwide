@@ -327,7 +327,14 @@
         "caption": "🏰 Chateau De Saint Cirgues #castles #castlesworldwide #CastleLovers #shorts ✨"
       },
       "scheduled_date": "2026-12-21",
-      "posted": false
+      "posted": true,
+      "youtube_video_id": "ULq4Z7L7vL0",
+      "instagram_media_id": "18126690184952066",
+      "posted_timestamp": "2026-12-21T16:04:35.001538",
+      "platforms_posted": {
+        "youtube": true,
+        "instagram": true
+      }
     },
     {
       "id": "castle_013",
