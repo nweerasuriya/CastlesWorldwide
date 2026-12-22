@@ -355,7 +355,14 @@
         "caption": "🏰 Chateau De Miremont #castles #castlesworldwide #CastleLovers #shorts ✨"
       },
       "scheduled_date": "2026-12-22",
-      "posted": false
+      "posted": true,
+      "youtube_video_id": "HdVv4Iy8OQo",
+      "instagram_media_id": "17922176793492447",
+      "posted_timestamp": "2026-12-22T16:04:11.237684",
+      "platforms_posted": {
+        "youtube": true,
+        "instagram": true
+      }
     },
     {
       "id": "castle_014",
