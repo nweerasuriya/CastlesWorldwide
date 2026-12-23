@@ -383,7 +383,14 @@
         "caption": "🏰 Chateau De Beausejour #castles #castlesworldwide #CastleLovers #shorts ✨"
       },
       "scheduled_date": "2026-12-23",
-      "posted": false
+      "posted": true,
+      "youtube_video_id": "9cdNV58uQkM",
+      "instagram_media_id": "18093972518286522",
+      "posted_timestamp": "2026-12-23T16:04:23.588437",
+      "platforms_posted": {
+        "youtube": true,
+        "instagram": true
+      }
     },
     {
       "id": "castle_015",
