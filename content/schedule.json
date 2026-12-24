@@ -411,7 +411,14 @@
         "caption": "🏰 Chateau Du Bernstein #castles #castlesworldwide #CastleLovers #shorts ✨"
       },
       "scheduled_date": "2026-12-24",
-      "posted": false
+      "posted": true,
+      "youtube_video_id": "61xyqgqZpRw",
+      "instagram_media_id": "18139436710739151",
+      "posted_timestamp": "2026-12-24T16:04:10.251515",
+      "platforms_posted": {
+        "youtube": true,
+        "instagram": true
+      }
     },
     {
       "id": "castle_016",
